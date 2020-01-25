@@ -90,6 +90,16 @@ The following screenshots depicts the steps for creating a new branch and pullin
 
 ![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/WEB1/DOCUMENTATION/git17.PNG)
 
+# TASK 10
+**Sync both local and remote repos**
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/WEB1/DOCUMENTATION/gitt.PNG)
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/WEB1/DOCUMENTATION/gitt1.PNG)
+
+
+
+
 
 
 
