@@ -27,13 +27,13 @@ viii.They are not a part of the final page that we build. Make the Page as close
 
 The following is the web design (responsive) as well as the code written for that.
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/WEB3/DOCUMENTATION/4.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/WEB3/DOCUMENTATION/5.PNG)
 
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/WEB3/DOCUMENTATION/4.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/WEB3/DOCUMENTATION/6.PNG)
 
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/WEB3/DOCUMENTATION/4.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/WEB3/DOCUMENTATION/7.PNG)
 
 
 
