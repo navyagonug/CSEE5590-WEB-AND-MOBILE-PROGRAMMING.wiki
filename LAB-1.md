@@ -1,0 +1,38 @@
+# **TASK 1**: Create a Multi-Page Responsive Website: Massive open online course (MOOC) webapplication. 
+
+## 1. INTRODUCTION
+Develop a MOOC application that by making use of technologies like HTML,CSS, Bootstrapping and JavaScript. Our task is to create a responsive MOOC web application. An MOOC is a portal where students can register and login to their profile. The students are provided with a functionality of having a look at their current course enrollments, their previous enrollments. The students would also be able to look at all the courses (At all levels, Graduate or Undergraduate) and enroll into them. 
+
+## 2. OBJECTIVE
+The main objective of this task is to achieve the following
+1. Develop a web application using HTML and style the web pages using CSS
+2. Create individual web pages as we navigate through the web applications
+3. Make these web pages as well as the images used responsive 
+4. Create a login access and guest access
+5. Segregate the details of courses as per the department (Computer Science, Electrical Engineering)
+6. Allow the students to have a look at their past and current enrollments.   
+
+## 3. APPROACHES/METHODS
+There are a series of HTML pages which are explained as follows,
+
+### LOGIN PAGE
+A student can login by using their credentials as well as login as a guest. However, the guest would only be able to view the courses. We have already defined a few student credentials which can used to login to the web application. These credentials are,
+**Username: Navya Password: navya1**
+**Username: Madhuri Password: madhuri1**
+**Username: JayaPrakash Password: jp1**
+
+The following screenshot depicts the login page,
+
+It can be seen from above that, the student can either sign up and register himself/herself as a new user or login using the existing credentials or continue as a guest,
+
+If the user is an existing user, he needs to enter the credentials. One of the following results arises,
+* If the user enters the credentials correctly, he/she will be redirected to the homepage
+* If the user doesn't enter any username or password, a warning message will be displayed saying 'please enter username'
+* If the user enters incorrect credentials, A validation for password would be performed and if validation is not passed, a warning message 'Invalid credentials' will be displayed. 
+
+If the user clicks on a sign-up button, the web application will now be redirected to 
+
+
+
+
+
