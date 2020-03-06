@@ -54,6 +54,15 @@ A code snippet for courses webpage showing different courses in each of the depa
 
 
 
+## 6.EVALUATION/DISCUSSION
+
+We as a team have created all the HTML pages by styling them using CSS and by including Javascript logic within these HTML pages. Students would efficiently able to sign-up and login into their account. Students would also be able to easily access information about their enrollments as well as their courses. This web application will enable students to get access to their information with an ease even with guest access (But a limited access). The guests can just have a look at the list of courses but cannot enroll into them.
+
+## 7. CONCLUSION
+This task has helped us in developing a responsive web application with rich UI. We have gained insights on how to make an enhanced use of CSS, Bootstrapping and Angular. This task also helped us in brainstorming and coming up with features that would enhance the web application. The outcome is an MOOC with good features and an interative UI.
+
+
+
 
 
 
