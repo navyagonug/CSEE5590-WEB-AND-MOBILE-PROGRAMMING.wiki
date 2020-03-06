@@ -48,6 +48,11 @@ When the user clicks on **Courses**, redirection to course HTML page will be don
 
 The following is a code snippet for profile.html page,
 
+The enrollment pages displays the list of courses along with other details such as Number of credits, Name of professor, Difficulty level etc is displayed. Code snippet is as follows,
+
+A code snippet for courses webpage showing different courses in each of the department upon a button click can be seen as follows,
+
+
 
 
 
