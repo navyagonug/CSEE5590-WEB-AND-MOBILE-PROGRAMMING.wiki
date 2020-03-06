@@ -1,7 +1,7 @@
 # **TASK 1**: Create a Multi-Page Responsive Website: Massive open online course (MOOC) webapplication. 
 
 ## 1. INTRODUCTION
-Develop a MOOC application that by making use of technologies like HTML,CSS, Bootstrapping and JavaScript. Our task is to create a responsive MOOC web application. An MOOC is a portal where students can register and login to their profile. The students are provided with a functionality of having a look at their current course enrollments, their previous enrollments. The students would also be able to look at all the courses (At all levels, Graduate or Undergraduate) and enroll into them. 
+Develop a MOOC application that by making use of technologies like HTML,CSS, Bootstrapping, JavaScript and Angular. Our task is to create a responsive MOOC web application. An MOOC is a portal where students can register and login to their profile. The students are provided with a functionality of having a look at their current course enrollments, their previous enrollments. The students would also be able to look at all the courses (At all levels, Graduate or Undergraduate) and enroll into them. 
 
 ## 2. OBJECTIVE
 The main objective of this task is to achieve the following
@@ -30,7 +30,32 @@ If the user is an existing user, he needs to enter the credentials. One of the f
 * If the user doesn't enter any username or password, a warning message will be displayed saying 'please enter username'
 * If the user enters incorrect credentials, A validation for password would be performed and if validation is not passed, a warning message 'Invalid credentials' will be displayed. 
 
-If the user clicks on a sign-up button, the web application will now be redirected to 
+If the user clicks on a sign-up button, the web application will now be redirected to a sign-up page
+
+If the user clicks on the guest button, He/She will just be able to navigate and browse through the courses in various departments (In this case, Computer Science and Electrical Engineering). 
+
+### HOMEPAGE
+Once the login is successful, the user gets an access to his/her homepage. In the homepage, there exists a navigation bar containing
+1. User profile
+2. Enrollments (Which further includes current and previous enrollments)
+3. Courses (Includes courses of all departments)
+
+When the user clicks on **My profile**, redirection to profile.html will be done as shown,
+
+When the user clicks on **Enrollments**, redirection to recent enrollments or previous enrollments HTML pages will be done as shown,
+
+When the user clicks on **Courses**, redirection to course HTML page will be done as shown,
+
+The following is a code snippet for profile.html page,
+
+
+
+
+
+
+ 
+
+
 
 
 
