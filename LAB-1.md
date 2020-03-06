@@ -17,7 +17,7 @@ There are a series of HTML pages which are explained as follows,
 
 ### LOGIN PAGE
 A student can login by using their credentials as well as login as a guest. However, the guest would only be able to view the courses. We have already defined a few student credentials which can used to login to the web application. These credentials are,
-1.**Username: Navya Password: navya1**
+1. **Username: Navya Password: navya1**
 2. **Username: Madhuri Password: madhuri1**
 3. **Username: JayaPrakash Password: jp1**
 
