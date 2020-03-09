@@ -80,24 +80,42 @@ We as a team have created all the HTML pages by styling them using CSS and by in
 This task has helped us in developing a responsive web application with rich UI. We have gained insights on how to make an enhanced use of CSS, Bootstrapping and Angular. This task also helped us in brainstorming and coming up with features that would enhance the web application. The outcome is an MOOC with good features and an interative UI.
 
 # **TASK 2**: Google Knowledge GraphSearch API
-## OBJECTIVE:
+## 1. INTRODUCTION
 Create an application which will display the description of the notable entities(e.g.,people, places, and things) that match specific criteria.
 Hints: 
 * API: https://kgsearch.googleapis.com/v1/entities:search?query=taylor+swift&key=API_KEY&limit=1&indent=TrueReference 
 * Link: https://developers.google.com/knowledge-graph/
 
-## Output:
+## 2. OBJECTIVE:
+The main objective of this task is to achieve the following
+1. Develop a angular application using HTML and style the web pages using CSS
+2. Create individual web pages as we navigate through the web applications
+3. Make these web pages as well as the images used responsive 
+4. When the user search for something, it should hit the api and show the response on the html page. 
+
+## 3. APPROACHES/METHODS
+Started of by creating an angular application and created components which indeed do the task where in .ts files the functions are present and html is used to render the output of the functions in the user friendly way.
+
+## 4. WORKFLOW:
+### Output:
 ![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/TASK-3/DOCUMENTATION/Output_1.PNG)
 ![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/TASK-3/DOCUMENTATION/output_2.PNG)
 ![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/TASK-3/DOCUMENTATION/output_3.PNG)
 ![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/TASK-3/DOCUMENTATION/output_4.PNG)
 ![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/TASK-3/DOCUMENTATION/output_5.PNG)
 
-## Source
+### Source
 ![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/TASK-3/DOCUMENTATION/source_1.PNG)
 
 ## Video link:
 https://drive.google.com/drive/folders/1oRLiNEAU0lz5JMCGhXze7z5MVdHH0GRR
+
+## 5. CONCLUSION:
+The angular application is created and it runs of http://localhost:4200 and the search page shows up
+
+
+
+
 
 
 
