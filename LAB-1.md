@@ -79,13 +79,22 @@ We as a team have created all the HTML pages by styling them using CSS and by in
 ## 7. CONCLUSION
 This task has helped us in developing a responsive web application with rich UI. We have gained insights on how to make an enhanced use of CSS, Bootstrapping and Angular. This task also helped us in brainstorming and coming up with features that would enhance the web application. The outcome is an MOOC with good features and an interative UI.
 
+# **TASK 2**: Google Knowledge GraphSearch API
+## OBJECTIVE:
+Create an application which will display the description of the notable entities(e.g.,people, places, and things) that match specific criteria.
+Hints: 
+* API: https://kgsearch.googleapis.com/v1/entities:search?query=taylor+swift&key=API_KEY&limit=1&indent=TrueReference 
+* Link: https://developers.google.com/knowledge-graph/
 
+## Output:
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/TASK-3/DOCUMENTATION/Output_1.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/TASK-3/DOCUMENTATION/output_2.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/TASK-3/DOCUMENTATION/output_3.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/TASK-3/DOCUMENTATION/output_4.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/TASK-3/DOCUMENTATION/output_5.PNG)
 
-
-
-
-
- 
+## Source
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/TASK-3/DOCUMENTATION/source_1.PNG)
 
 
 
