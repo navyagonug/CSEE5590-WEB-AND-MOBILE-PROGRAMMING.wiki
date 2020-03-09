@@ -22,24 +22,34 @@ A student can login by using their credentials as well as login as a guest. Howe
 3. **Username: JayaPrakash Password: jp1**
 
 The following screenshot depicts the login page,
-1
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/1.PNG)
 
 It can be seen from above that, the student can either sign up and register himself/herself as a new user or login using the existing credentials or continue as a guest,
-2
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/2.PNG)
 
 If the user is an existing user, he needs to enter the credentials. One of the following results arises,
 * If the user enters the credentials correctly, he/she will be redirected to the homepage
-3
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/3.PNG)
+
 * If the user doesn't enter any username or password, a warning message will be displayed saying 'please enter username'
-4
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/4.PNG)
+
 * If the user enters incorrect credentials, A validation for password would be performed and if validation is not passed, a warning message 'Invalid credentials' will be displayed. 
-5
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/5.PNG)
 
 If the user clicks on a sign-up button, the web application will now be redirected to a sign-up page
-6
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/6.PNG)
 
 If the user clicks on the guest button, He/She will just be able to navigate and browse through the courses in various departments (In this case, Computer Science and Electrical Engineering). 
-7
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/7.PNG)
+
 ### HOMEPAGE
 Once the login is successful, the user gets an access to his/her homepage. In the homepage, there exists a navigation bar containing
 1. User profile
@@ -47,22 +57,29 @@ Once the login is successful, the user gets an access to his/her homepage. In th
 3. Courses (Includes courses of all departments)
 
 When the user clicks on **My profile**, redirection to profile.html will be done as shown,
-8
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/8.PNG)
 
 
 When the user clicks on **Enrollments**, redirection to recent enrollments or previous enrollments HTML pages will be done as shown,
-10
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/10.PNG)
 
 When the user clicks on **Courses**, redirection to course HTML page will be done as shown,
-11
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/11.PNG)
+
 The following is a code snippet for profile.html page,
-9
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/9.PNG)
 
 The enrollment pages displays the list of courses along with other details such as Number of credits, Name of professor, Difficulty level etc is displayed. Code snippet is as follows,
-12
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/12.PNG)
 
 A code snippet for courses webpage showing different courses in each of the department upon a button click can be seen as follows,
-13
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/13.PNG)
 
 
 ## DATASET/PARAMETERS
