@@ -27,28 +27,28 @@ The following screenshot depicts the login page,
 
 It can be seen from above that, the student can either sign up and register himself/herself as a new user or login using the existing credentials or continue as a guest,
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/2.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/2.PNG)
 
 If the user is an existing user, he needs to enter the credentials. One of the following results arises,
 * If the user enters the credentials correctly, he/she will be redirected to the homepage
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/3.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/3.PNG)
 
 * If the user doesn't enter any username or password, a warning message will be displayed saying 'please enter username'
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/4.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/4.PNG)
 
 * If the user enters incorrect credentials, A validation for password would be performed and if validation is not passed, a warning message 'Invalid credentials' will be displayed. 
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/5.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/5.PNG)
 
 If the user clicks on a sign-up button, the web application will now be redirected to a sign-up page
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/6.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/6.PNG)
 
 If the user clicks on the guest button, He/She will just be able to navigate and browse through the courses in various departments (In this case, Computer Science and Electrical Engineering). 
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/7.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/7.PNG)
 
 ### HOMEPAGE
 Once the login is successful, the user gets an access to his/her homepage. In the homepage, there exists a navigation bar containing
@@ -58,72 +58,72 @@ Once the login is successful, the user gets an access to his/her homepage. In th
 
 When the user clicks on **My profile**, redirection to profile.html will be done as shown,
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/8.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/8.PNG)
 
 
 When the user clicks on **Enrollments**, redirection to recent enrollments or previous enrollments HTML pages will be done as shown,
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/10.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/10.PNG)
 
 When the user clicks on **Courses**, redirection to course HTML page will be done as shown,
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/11.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/11.PNG)
 
 The following is a code snippet for profile.html page,
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/9.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/9.PNG)
 
 The enrollment pages displays the list of courses along with other details such as Number of credits, Name of professor, Difficulty level etc is displayed. Code snippet is as follows,
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/12.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/12.PNG)
 
 A code snippet for courses webpage showing different courses in each of the department upon a button click can be seen as follows,
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/13.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/13.PNG)
 
 ## 4. WORKFLOW
 
 The login page looks as follows,
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/14.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/14.PNG)
 
 When the user enter no credentials, An error message is displayed as follows,
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/15.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/15.PNG)
 
 When the user enters incorrect credentials, the following warning message is displayed,
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/16.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/16.PNG)
 
 If the user is new and would like to register himself/herself, He/She would click on sign-up button which would redirect to the following page,
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/24.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/24.PNG)
 
 
 Once the user enters correct credentials, he will be redirected to a homepage, It is shown as follows,
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/17.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/17.PNG)
 
 
 When the user clicks on 'My Profile', his/her details with their photograph would be displayed,
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/18.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/18.PNG)
 
 When the user clicks on Enrollments in the navigation bar, he gets to view current enrollments as well as previous enrollments as follows,
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/19.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/19.PNG)
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/20.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/20.PNG)
 
 When the user clicks on 'Courses', He can access these courses that are segregated into two departments as follows. The user would also be able to enroll into the applicable courses.
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/21.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/21.PNG)
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/22.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/22.PNG)
 
 When the user tries to view the courses as a guest, he would just be able to have a look at the courses but might not be able to access them. This can be seen as follows, 
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/23.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/23.PNG)
 
 
 
