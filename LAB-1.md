@@ -81,7 +81,7 @@ A code snippet for courses webpage showing different courses in each of the depa
 
 ![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/13.PNG)
 
-## WORKFLOW
+## 4. WORKFLOW
 
 The login page looks as follows,
 
@@ -96,6 +96,9 @@ When the user enters incorrect credentials, the following warning message is dis
 ![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/16.PNG)
 
 If the user is new and would like to register himself/herself, He/She would click on sign-up button which would redirect to the following page,
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/24.PNG)
+
 
 Once the user enters correct credentials, he will be redirected to a homepage, It is shown as follows,
 
@@ -124,14 +127,14 @@ When the user tries to view the courses as a guest, he would just be able to hav
 
 
 
-## DATASET/PARAMETERS
+## 5. DATASET/PARAMETERS
 
 A student can login by using their credentials as well as login as a guest. However, the guest would only be able to view the courses. We have already defined a few student credentials which can used to login to the web application. These credentials are,
 1. **Username: Navya Password: navya1**
 2. **Username: Madhuri Password: madhuri1**
 3. **Username: JayaPrakash Password: jp1**
 
-## 6.EVALUATION/DISCUSSION
+## 6. EVALUATION/DISCUSSION
 
 We as a team have created all the HTML pages by styling them using CSS and by including Javascript logic within these HTML pages. Students would efficiently able to sign-up and login into their account. Students would also be able to easily access information about their enrollments as well as their courses. This web application will enable students to get access to their information with an ease even with guest access (But a limited access). The guests can just have a look at the list of courses but cannot enroll into them.
 
