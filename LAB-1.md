@@ -23,7 +23,7 @@ A student can login by using their credentials as well as login as a guest. Howe
 
 The following screenshot depicts the login page,
 
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/1.PNG)
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/task-1%20MOOC/DOCUMENTATION/1.PNG)
 
 It can be seen from above that, the student can either sign up and register himself/herself as a new user or login using the existing credentials or continue as a guest,
 
