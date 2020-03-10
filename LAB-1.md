@@ -141,7 +141,58 @@ We as a team have created all the HTML pages by styling them using CSS and by in
 ## 7. CONCLUSION
 This task has helped us in developing a responsive web application with rich UI. We have gained insights on how to make an enhanced use of CSS, Bootstrapping and Angular. This task also helped us in brainstorming and coming up with features that would enhance the web application. The outcome is an MOOC with good features and an interative UI.
 
-# **TASK 2**: Google Knowledge GraphSearch API
+# **TASK 2**:Snake game with Angular
+## 1. INTRODUCTION
+1.Create a snake game  Use keycodes for the up/down/left/right arrow  and Print the best score of the game
+
+Hints: https://en.wikipedia.org/wiki/Snake_(video_game_genre)
+
+## 2. OBJECTIVE:
+1. we need to develop an snake game 
+2. we will use the keycodes for the up/down/left/right arrow 
+3.In the game we have 3 levels where classic, nowall and obstacles.
+4.Print the best score of the game
+
+## 3. APPROACHES/METHODS
+we will develop an angular application with node
+we have created the snake html code and depending on the boolean values set the game value is decided 
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/TASK-2/Documents/1.JPG)
+
+we have created three constant variables for the game 
+1.Controls 
+2.colours 
+3. game modes 
+
+depending on the this we can easily pass these variables to the game 
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/TASK-2/Documents/2.JPG)
+
+we have created app component typescript file for the implementation of the methods 
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/TASK-2/Documents/3.JPG)
+
+
+## 4. WORKFLOW:
+
+This is how the game application looks 
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/TASK-2/Documents/4.JPG)
+
+
+we have three modes for the game 
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/TASK-2/Documents/6.JPG)
+
+
+Game with the obstacles
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/TASK-2/Documents/5.JPG) 
+
+## 5. CONCLUSION:
+
+We have implemeted the snake game using Angular 
+
+
+# **TASK 3**: Google Knowledge GraphSearch API
 ## 1. INTRODUCTION
 Create an application which will display the description of the notable entities(e.g.,people, places, and things) that match specific criteria.
 Hints: 
