@@ -85,22 +85,42 @@ A code snippet for courses webpage showing different courses in each of the depa
 
 The login page looks as follows,
 
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/14.PNG)
+
 When the user enter no credentials, An error message is displayed as follows,
 
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/15.PNG)
+
 When the user enters incorrect credentials, the following warning message is displayed,
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/16.PNG)
 
 If the user is new and would like to register himself/herself, He/She would click on sign-up button which would redirect to the following page,
 
 Once the user enters correct credentials, he will be redirected to a homepage, It is shown as follows,
 
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/17.PNG)
+
 
 When the user clicks on 'My Profile', his/her details with their photograph would be displayed,
 
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/18.PNG)
+
 When the user clicks on Enrollments in the navigation bar, he gets to view current enrollments as well as previous enrollments as follows,
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/19.PNG)
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/20.PNG)
 
 When the user clicks on 'Courses', He can access these courses that are segregated into two departments as follows. The user would also be able to enroll into the applicable courses.
 
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/21.PNG)
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/22.PNG)
+
 When the user tries to view the courses as a guest, he would just be able to have a look at the courses but might not be able to access them. This can be seen as follows, 
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-1/Task-1%20MOOC/DOCUMENTATION/23.PNG)
 
 
 
