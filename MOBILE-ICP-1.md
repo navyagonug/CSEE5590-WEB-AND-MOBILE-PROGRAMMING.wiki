@@ -15,19 +15,21 @@ The mainactivity.java class is already existing. I have created another java cla
 
 ![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/MOBILE-1/DOCUMENTATION/2.PNG)
 
-Similarly, the layout xml files snippet is as follows
-
 ![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/MOBILE-1/DOCUMENTATION/3.PNG)
 
+Similarly, the layout xml files snippet is as follows
+
 ![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/MOBILE-1/DOCUMENTATION/4.PNG)
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/MOBILE-1/DOCUMENTATION/5.PNG)
 
 I have made use of Nexus phone emulator since I do not have an access to an android mobile currently. The output for this is as follows,
-
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/MOBILE-1/DOCUMENTATION/4.PNG)
 
 ![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/MOBILE-1/DOCUMENTATION/6.PNG)
 
 ![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/MOBILE-1/DOCUMENTATION/8.PNG)
+
+
 
 
 
