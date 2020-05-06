@@ -32,14 +32,14 @@ There are certain details that needs to be filled in by the user to register him
 2. Last Name
 3. E-mail ID
 
-
-Once the user registers, He will be able to sign-in. The sign-up page looks as follows,
 ![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-2/DOCUMENTATION/L13.PNG)
 
+Once the user registers, He will be able to sign-in. The sign-up page looks as follows,
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-2/DOCUMENTATION/L14.PNG)
 
 Once the user logins, His/Her details will be displayed that he has entered during signing up. 
 Here is the screenshot depicting that,
-![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-2/DOCUMENTATION/L14.PNG)
 
 ![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-2/DOCUMENTATION/L15.PNG)
 
