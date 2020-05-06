@@ -1,5 +1,8 @@
 # TASK-1
 # QUESTION
+
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-2/DOCUMENTATION/L11.PNG)
+
 # INTRODUCTION
 The main task here is design a login and a sign-up page. After a login page, the android applications should display the details of the student. Another requirement there exists is that there should also be a logout button which redirects to the original homepage. 
 
@@ -18,8 +21,10 @@ The following homepage contains the following two buttons,
 * Sign-In
 
 The following screenshot depicts the homepage,
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-2/DOCUMENTATION/L12.PNG)
 
 The following is the gradle file which adds classpaths and implementations to help get connected to Firebase. This Firebase is used to store the details of the user who registers himself/herself. 
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-2/DOCUMENTATION/LGRADLE.PNG)
 
 The register page looks as follows,
 There are certain details that needs to be filled in by the user to register himself. Some of those details are,
@@ -28,13 +33,15 @@ There are certain details that needs to be filled in by the user to register him
 3. E-mail ID
 
 
-Once the user registers, He will be able to sign-in. The sign-in page looks as follows,
-
+Once the user registers, He will be able to sign-in. The sign-up page looks as follows,
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-2/DOCUMENTATION/L13.PNG)
 
 
 Once the user logins, His/Her details will be displayed that he has entered during signing up. 
 Here is the screenshot depicting that,
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-2/DOCUMENTATION/L14.PNG)
 
+![](https://github.com/navyagonug/CSEE5590-WEB-AND-MOBILE-PROGRAMMING/blob/master/LAB-2/DOCUMENTATION/L15.PNG)
 
 The above screenshot also depicts that there is a logout button. When we click on the logout button, the redirection is done to the following page.
 
